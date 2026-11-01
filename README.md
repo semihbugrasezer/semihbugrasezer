@@ -6,7 +6,7 @@
 
 Building autonomous AI agents, intelligent workflows, and production-ready LLM applications.
 
-[sezz.dev](https://sezz.dev) · [LinkedIn](https://www.linkedin.com/in/semihbugrasezer/) · [semih.b.sezer@gmail.com](mailto:semih.b.sezer@gmail.com) · [Seerxo](https://seerxo.com)
+[sezz.dev](https://sezz.dev) · [LinkedIn](https://www.linkedin.com/in/semihbugrasezer/) · [hello@sezz.dev](mailto:hello@sezz.dev) · [Seerxo](https://seerxo.com)
 
 **Open to AI Engineer roles.**
 
