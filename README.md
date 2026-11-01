@@ -2,11 +2,13 @@
 
 # Semih Buğra Sezer
 
-**Computer Engineer · Backend & DevOps · Applied AI**
+**AI Engineer · Agentic AI & LLM Systems**
 
-Building dependable software, developer tools, and AI-powered systems.
+Building autonomous AI agents, intelligent workflows, and production-ready LLM applications.
 
-[GitHub](https://github.com/semihbugrasezer) · [Seerxo](https://seerxo.com)
+[sezz.dev](https://sezz.dev) · [LinkedIn](https://www.linkedin.com/in/semihbugrasezer/) · [semih.b.sezer@gmail.com](mailto:semih.b.sezer@gmail.com) · [Seerxo](https://seerxo.com)
+
+**Open to AI Engineer roles.**
 
 </div>
 
@@ -14,32 +16,28 @@ Building dependable software, developer tools, and AI-powered systems.
 
 ### About me
 
-I'm a computer engineer who enjoys turning complex ideas into practical, maintainable software. My interests span backend engineering, infrastructure automation, developer security, and AI agents that operate within clear boundaries.
+I'm a computer engineer (B.Sc., Karabük University) designing and building agentic AI systems, LLM-powered applications and developer tools. My work combines AI orchestration, backend engineering, reliable infrastructure and security-conscious system design.
 
-- **Engineering:** APIs, distributed systems, testing, and production reliability
-- **Infrastructure:** Docker, CI/CD, Linux, and deployment automation
-- **AI:** LLM integrations, agentic workflows, and safe automation
-- **Approach:** Build thoughtfully, measure outcomes, and document trade-offs
+- **Agentic AI:** task orchestration with persisted state, deterministic triggers, isolated execution and human approval
+- **LLM applications:** MCP servers and tool calling, versioned APIs, deterministic validation next to generation
+- **Evaluation:** golden evals in CI for unsupported claims, malformed output and prompt injection
+- **Foundations:** backend services on PostgreSQL, Docker, CI/CD and written threat models
 
 ### Selected projects
 
-| Project | What it does |
-| --- | --- |
-| **[SigSieve](https://github.com/semihbugrasezer/sigsieve)** | Experimental Rust SSH-agent filtering proxy with optional verified destination binding. |
-| **[Seerxo OS](https://github.com/Seerxo/seerxo-os)** | Agent-driven company operating system built around operational memory, bounded agents, and traceable releases. |
-| **[Seerxo](https://seerxo.com)** | AI-assisted tools for improving Etsy listing workflows and SEO research. |
+| Project | What it does | Case study |
+| --- | --- | --- |
+| **[Seerxo OS](https://github.com/Seerxo/seerxo-os)** | Agent-driven operating system for a small company: operational memory, deterministic work detection, sandboxed coding agents and a signed release gateway. | [sezz.dev](https://sezz.dev/projects/seerxo-os/) |
+| **[Seerxo](https://github.com/semihbugrasezer/seerxo)** | Live LLM product for Etsy listings — CLI, MCP server, remote MCP and Claude Code skill. | [sezz.dev](https://sezz.dev/projects/seerxo/) |
+| **[SigSieve](https://github.com/semihbugrasezer/sigsieve)** | Experimental Rust SSH-agent filtering proxy with optional verified destination binding. | [sezz.dev](https://sezz.dev/projects/sigsieve/) |
 
 ### Tech I work with
 
-**Languages:** Go · Python · TypeScript · JavaScript · Rust  
-**Backend & data:** Node.js · PostgreSQL · Redis · MongoDB  
-**Frontend:** React  
+**Languages:** Python · TypeScript · Go · Rust · JavaScript  
+**Backend & data:** FastAPI · Node.js · PostgreSQL · Redis · REST · MCP / JSON-RPC  
 **Infrastructure:** Docker · GitHub Actions · Linux · CI/CD  
-**AI & automation:** LLM APIs · agent workflows · tool integrations
-
-### What I'm focusing on
-
-Reliable AI-native products, security-conscious developer tooling, and systems that are useful beyond a demo.
+**AI tooling:** Claude Code · Codex CLI · LLM APIs  
+**Frontend:** React
 
 ---
 
