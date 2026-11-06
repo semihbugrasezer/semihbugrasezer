@@ -4,7 +4,7 @@
 
 **AI Engineer · Agentic AI & LLM Systems**
 
-Building autonomous AI agents, intelligent workflows, and production-ready LLM applications.
+Building agentic AI systems, LLM applications and developer tools.
 
 [sezz.dev](https://sezz.dev) · [LinkedIn](https://www.linkedin.com/in/semihbugrasezer/) · [hello@sezz.dev](mailto:hello@sezz.dev) · [Seerxo](https://seerxo.com)
 
@@ -27,17 +27,16 @@ I'm a computer engineer (B.Sc., Karabük University) designing and building agen
 
 | Project | What it does | Case study |
 | --- | --- | --- |
-| **[Acthelm](https://github.com/Seerxo/seerxo-os)** | Agent-driven operating system for a small company: operational memory, deterministic work detection, sandboxed coding agents and a signed release gateway. | [sezz.dev](https://sezz.dev/projects/acthelm/) |
+| **[Acthelm](https://github.com/Seerxo/Acthelm)** | Agent-driven operating system for a small company: operational memory, deterministic work detection, sandboxed coding agents and a signed release gateway. | [sezz.dev](https://sezz.dev/projects/acthelm/) |
 | **[Seerxo](https://github.com/semihbugrasezer/seerxo)** | Live LLM product for Etsy listings — CLI, MCP server, remote MCP and Claude Code skill. | [sezz.dev](https://sezz.dev/projects/seerxo/) |
 | **[SigSieve](https://github.com/semihbugrasezer/sigsieve)** | Experimental Rust SSH-agent filtering proxy with optional verified destination binding. | [sezz.dev](https://sezz.dev/projects/sigsieve/) |
 
-### Tech I work with
+### Tech Stack
 
-**Languages:** Python · TypeScript · Go · Rust · JavaScript  
-**Backend & data:** FastAPI · Node.js · PostgreSQL · Redis · REST · MCP / JSON-RPC  
-**Infrastructure:** Docker · GitHub Actions · Linux · CI/CD  
-**AI tooling:** Claude Code · Codex CLI · LLM APIs  
-**Frontend:** React
+**AI & LLM:** Claude Code · Codex CLI · MCP · LLM APIs  
+**Languages:** Python · TypeScript · JavaScript · Go · Rust  
+**Backend & Frontend:** FastAPI · Node.js · React · WebRTC  
+**Databases & Infrastructure:** PostgreSQL · MongoDB · Firebase · Docker
 
 ---
 
