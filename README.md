@@ -1,8 +1,8 @@
 # Semih Buğra Sezer
 
-**AI Engineer · Agentic AI & LLM Systems** · Istanbul, Türkiye
+**Software Engineer** · Istanbul, Türkiye
 
-I design and build agentic AI systems, LLM applications and developer tools, with a focus on making model output verifiable and keeping agents within clear limits.
+I build agentic AI systems, LLM applications and developer tools.
 
 [Portfolio](https://sezz.dev) · [LinkedIn](https://www.linkedin.com/in/semihbugrasezer/) · [hello@sezz.dev](mailto:hello@sezz.dev)
 
