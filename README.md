@@ -30,7 +30,7 @@ I design and build agentic AI systems, LLM applications and developer tools, wit
 
 - **Languages:** Python, TypeScript, JavaScript, Rust, Go
 - **AI and LLM:** MCP, LLM APIs, Ollama, LangChain, FAISS, Claude Code, Codex CLI
-- **Backend and web:** FastAPI, Node.js, React
+- **Backend and web:** FastAPI, Node.js, React, WebRTC
 - **Data and infrastructure:** PostgreSQL, Redis, MongoDB, Firebase, Docker, GitHub Actions
 
 ## Education
