@@ -1,50 +1,40 @@
-<div align="center">
-
 # Semih Buğra Sezer
 
-**AI Engineer · Agentic AI & LLM Systems**
+**AI Engineer · Agentic AI & LLM Systems** · Istanbul, Türkiye
 
-Building agentic AI systems, LLM applications and developer tools.
+I design and build agentic AI systems, LLM applications and developer tools, with a focus on making model output verifiable and keeping agents within clear limits.
 
-[sezz.dev](https://sezz.dev) · [LinkedIn](https://www.linkedin.com/in/semihbugrasezer/) · [hello@sezz.dev](mailto:hello@sezz.dev) · [Seerxo](https://seerxo.com)
+[Portfolio](https://sezz.dev) · [LinkedIn](https://www.linkedin.com/in/semihbugrasezer/) · [hello@sezz.dev](mailto:hello@sezz.dev)
 
 **Open to AI Engineer roles.**
 
-</div>
+## Selected work
 
----
-
-### About me
-
-I'm a computer engineer (B.Sc., Karabük University) designing and building agentic AI systems, LLM-powered applications and developer tools. My work combines AI orchestration, backend engineering, reliable infrastructure and security-conscious system design.
-
-- **Agentic AI:** task orchestration with persisted state, deterministic triggers, isolated execution and human approval
-- **LLM applications:** MCP servers and tool calling, versioned APIs, deterministic validation next to generation
-- **Evaluation:** golden evals in CI for unsupported claims, malformed output and prompt injection
-- **Foundations:** backend services on PostgreSQL, Docker, CI/CD and written threat models
-
-### Selected projects
-
-| Project | What it does | More |
+| Project | What it is | Built with |
 | --- | --- | --- |
-| **[Acthelm](https://github.com/Seerxo/Acthelm)** | Agent-driven operating system for a small company: operational memory, deterministic work detection, sandboxed coding agents and a signed release gateway. | [sezz.dev](https://sezz.dev/projects/acthelm/) |
-| **[Seerxo](https://github.com/semihbugrasezer/seerxo)** | Live LLM product for Etsy listings — CLI, MCP server, remote MCP and Claude Code skill. | [sezz.dev](https://sezz.dev/projects/seerxo/) |
-| **[SigSieve](https://github.com/semihbugrasezer/sigsieve)** | Experimental Rust SSH-agent filtering proxy with optional verified destination binding. | [sezz.dev](https://sezz.dev/projects/sigsieve/) |
-| **[CV Screening Bot](https://github.com/semihbugrasezer/cv-screening-bot)** | Telegram bot that screens CVs against plain-language criteria with a local LLM. Scores must cite quotes verified in the CV; ranking is computed in code. | — |
-| **[Chat to Multi-PDF](https://github.com/semihbugrasezer/chat-to-multipdf)** | Retrieval-augmented question answering over several PDFs with LangChain, FAISS and Google Gemini. Learning project, 2024. | — |
-| **[Network Simulation Dashboard](https://github.com/semihbugrasezer/network-simulation-dashboard)** | Interactive comparison of five queueing algorithms on three topologies, from ns-3 simulation results. Senior project. | [Live demo](https://network-simulation-dashboard.vercel.app) |
+| **[Acthelm](https://github.com/Seerxo/Acthelm)**<br>[Case study](https://sezz.dev/projects/acthelm/) | An agent-driven operating system for a small company. State lives in PostgreSQL, code decides when there is work, agents run in sandboxes, and releases are signed. | Python, FastAPI, PostgreSQL, Docker |
+| **[Seerxo](https://github.com/semihbugrasezer/seerxo)**<br>[Case study](https://sezz.dev/projects/seerxo/) · [Live](https://seerxo.com) | A live LLM product that writes and audits Etsy listings, available as a CLI, an MCP server and a Claude Code skill. | Node.js, MCP, REST |
+| **[SigSieve](https://github.com/semihbugrasezer/sigsieve)**<br>[Case study](https://sezz.dev/projects/sigsieve/) | An SSH agent proxy that forwards only the keys you allow, with optional destination binding. v1.0.0, not independently audited. | Rust, OpenSSH protocol, fuzzing |
+| **[CV Screening Bot](https://github.com/semihbugrasezer/cv-screening-bot)**<br>[Case study](https://sezz.dev/projects/cv-screening-bot/) | A Telegram bot that scores CVs with a local LLM. Scores must cite quotes verified in the CV, and ranking is computed in code. | Python, Pydantic, Ollama |
 
-### Tech Stack
+**Earlier work:** [Self-Hosted DevOps Platform](https://github.com/semihbugrasezer/self-hosted-devops) · [Chat to Multi-PDF](https://github.com/semihbugrasezer/chat-to-multipdf) (RAG) · [Network Simulation Dashboard](https://github.com/semihbugrasezer/network-simulation-dashboard) (senior project)
 
-**AI & LLM:** Claude Code · Codex CLI · MCP · LLM APIs  
-**Languages:** Python · TypeScript · JavaScript · Go · Rust  
-**Backend & Frontend:** FastAPI · Node.js · React · WebRTC  
-**Databases & Infrastructure:** PostgreSQL · MongoDB · Firebase · Docker
+## What I focus on
 
----
+- **Agent systems:** persisted state, deterministic triggers, isolated execution and human approval
+- **LLM applications:** MCP servers, tool calling, structured output and evidence checks
+- **Evaluation:** golden evals in CI for unsupported claims, malformed output and prompt injection
+- **Security:** least privilege, written threat models and documented limitations
 
-<div align="center">
+## Technologies
 
-*Build systems that people can understand, operate, and trust.*
+| | |
+| --- | --- |
+| **Languages** | Python, TypeScript, JavaScript, Rust, Go |
+| **AI and LLM** | MCP, LLM APIs, Ollama, LangChain, FAISS, Claude Code, Codex CLI |
+| **Backend and web** | FastAPI, Node.js, React |
+| **Data and infrastructure** | PostgreSQL, Redis, MongoDB, Firebase, Docker, GitHub Actions |
 
-</div>
+## Education
+
+B.Sc. in Computer Engineering, Karabük University
